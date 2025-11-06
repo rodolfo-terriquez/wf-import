@@ -1,0 +1,3 @@
+requests>=2.31.0
+mistletoe>=1.3.0
+

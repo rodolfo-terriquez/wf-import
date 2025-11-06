@@ -1,0 +1,95 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+pip-wheel-metadata/
+share/python-wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# Virtual Environments
+venv/
+env/
+ENV/
+env.bak/
+venv.bak/
+.venv/
+
+# IDE / Editor
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.project
+.pydevproject
+.settings/
+*.sublime-project
+*.sublime-workspace
+
+# OS Files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# API Keys and Configuration (SECURITY CRITICAL)
+config
+*.key
+*.secret
+.env
+.env.local
+*_api_key*
+*-api-key*
+API_KEY*
+
+# Import Session Files
+import_session.json
+
+# Test and Example Files (may contain personal data)
+test-files/
+example.md
+existentialism.md
+gardening-journal.md
+marketing-campign.md
+
+# Documentation drafts (keep only essential docs)
+AUTOMATIC_NODE_RESOLUTION.md
+BATCH_DEMO.md
+BATCH_IMPORT.md
+FLAT_STRUCTURE_EXAMPLE.md
+QUICK_START.md
+tasks.md
+notes.md
+
+# Testing scripts (development only)
+test_url_parsing.py
+
+# Build and distribution
+*.whl
+
+# AI Files
+CHANGES.md
+
+#testing
+diagnose.py
+find_node.py
